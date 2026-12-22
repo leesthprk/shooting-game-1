@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>腐朽迴廊：1999</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <canvas id="screen" width="320" height="200"></canvas>
+    <div id="crt-overlay"></div>
+    <div id="vignette"></div>
+    <div id="damage-flash"></div>
+
+    <!-- HUD -->
+    <div id="hud">
+      <div class="hud-panel">
+        <div class="hud-label">VITALS (ECG)</div>
+        <canvas id="ecg-canvas" width="120" height="36"></canvas>
+        <div class="hud-value"><span id="hp-val">100</span>%</div>
+      </div>
+      <div class="hud-panel center-panel">
+        <div class="hud-label">RADIO STATIC</div>
+        <div id="radio-indicator">OFFLINE</div>
+        <div class="hud-sub" id="status-msg">SEARCH THE WARD</div>
+      </div>
+      <div class="hud-panel right-panel">
+        <div class="hud-label">9MM AMMO</div>
+        <div class="hud-value" id="ammo-val">12 / 36</div>
+        <div class="hud-sub">KILLS: <span id="kills-val">0</span></div>
+      </div>
+    </div>
+
+    <!-- Crosshair -->
+    <div id="crosshair">+</div>
+
+    <!-- Start / Game Over Overlay -->
+    <div id="overlay">
+      <h1 id="overlay-title">腐朽迴廊：1999</h1>
+      <p id="overlay-desc">
+        病態的黃綠色診療棟。收音機傳來刺耳的靜電雜訊——它們就在附近。<br><br>
+        [W A S D] 移動 &nbsp;|&nbsp; [滑鼠 / ← →] 轉向 &nbsp;|&nbsp; [左鍵 / 空白鍵] 射擊<br>
+        [R] 裝填 &nbsp;|&nbsp; [F] 手電筒開關 &nbsp;|&nbsp; [Shift] 奔跑
+      </p>
+      <button id="start-btn">進入診療棟</button>
+    </div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/map.js"></script>
+  <script src="js/textures.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
